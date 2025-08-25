@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BT_SP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">BT_SP</div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="profile">โปรไฟล์</a></li>
+                <li><a href="#" class="nav-link" data-page="menu">เมนูอาหาร</a></li>
+                <li><a href="#" class="nav-link" data-page="calculator">เครื่องคิดเลข</a></li>
+            </ul>
+            <div class="color-controls">
+                <button class="color-btn red" data-color="red" title="สีแดง"></button>
+                <button class="color-btn green" data-color="green" title="สีเขียว"></button>
+                <button class="color-btn blue" data-color="blue" title="สีน้ำเงิน"></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Profile Page -->
+        <div id="profile" class="page active">
+            <div class="profile-container">
+                <div class="profile-image" id="profileImage">
+                    <img id="profilePic" src="75104.jpg" alt="Profile">
+                </div>
+
+                <h1 class="profile-name">นางสาวศศิรา ปาสกิต</h1>
+                <p class="profile-title">แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/19ZPo9i5Rg/" class="social-link" target="_blank">
+                        📘 Facebook
+                    </a>
+                    <a href="https://www.instagram.com/tsp_bt_toey5?igsh=N3JyNnZ5NXFrcnZu" class="social-link instagram" target="_blank">
+                        📷 Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Page -->
+        <div id="menu" class="page">
+            <div class="menu-container">
+                <h2 class="menu-title">🍽️ เมนูอาหารไทยยอดนิยม</h2>
+                <div class="food-grid">
+                    <div class="food-item">
+                        <div class="food-image pad-thai">🍜</div>
+                        <div class="food-info">
+                            <h3 class="food-name">ผัดไทย</h3>
+                            <p class="food-price">60 บาท</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-image som-tam">🥗</div>
+                        <div class="food-info">
+                            <h3 class="food-name">ส้มตำ</h3>
+                            <p class="food-price">45 บาท</p>
+                        </div>
+                    </div>
+                    <div class="food-item">
+                        <div class="food-image mango-rice">🥭</div>
+                        <div class="food-info">
+                            <h3 class="food-name">ข้าวเหนียวมะม่วง</h3>
+                            <p class="food-price">80 บาท</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Calculator Page -->
+        <div id="calculator" class="page">
+            <div class="calculator-container">
+                <h2 class="calculator-title">🧮 เครื่องคิดเลขบวก</h2>
+                <div class="input-group">
+                    <label class="input-label">ตัวเลขที่ 1:</label>
+                    <input type="number" id="number1" class="number-input" placeholder="กรอกตัวเลขที่ 1">
+                </div>
+                <div class="input-group">
+                    <label class="input-label">ตัวเลขที่ 2:</label>
+                    <input type="number" id="number2" class="number-input" placeholder="กรอกตัวเลขที่ 2">
+                </div>
+                <button class="calculate-btn" onclick="calculateSum()">🔢 คำนวณ</button>
+                <div class="result" id="result">
+                    กรอกตัวเลขแล้วกดปุ่มคำนวณ
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="scrip.js"></script>
+</body>
+</html>
